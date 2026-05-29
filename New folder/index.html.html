@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Mum ❤️</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: 'Poppins', sans-serif;
+    overflow:hidden;
+    color:white;
+}
+
+/* BACKGROUND SLIDESHOW */
+.bg-slide{
+    position:fixed;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    background:black;
+    opacity:0;
+    transition:2s ease-in-out;
+    z-index:-2;
+    filter:brightness(0.5);
+}
+
+.bg-slide.active{
+    opacity:1;
+}
+
+/* DARK OVERLAY */
+.overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.4);
+    z-index:-1;
+}
+
+/* CONTENT */
+.container{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+/* TITLE */
+h1{
+    color:gold;
+    font-size:2.5rem;
+    text-shadow:0 0 10px black;
+}
+
+/* LETTER */
+#typing{
+    max-width:650px;
+    margin-top:20px;
+    line-height:1.7;
+    font-size:1rem;
+    border-right:2px solid white;
+    white-space:pre-wrap;
+}
+
+/* BUTTON */
+button{
+    margin-top:20px;
+    padding:14px 35px;
+    border:none;
+    border-radius:30px;
+    background:gold;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* HEARTS */
+.heart{
+    position:absolute;
+    color:pink;
+    animation:float 6s linear forwards;
+}
+
+@keyframes float{
+    from{transform:translateY(100vh);}
+    to{transform:translateY(-10vh);opacity:0;}
+}
+
+/* FIREWORKS */
+.firework{
+    position:absolute;
+    width:6px;
+    height:6px;
+    background:gold;
+    border-radius:50%;
+    animation:explode 1s ease-out;
+}
+
+@keyframes explode{
+    to{transform:scale(12);opacity:0;}
+}
+
+/* CONFETTI */
+.confetti{
+    position:fixed;
+    width:8px;
+    height:8px;
+    top:-10px;
+    animation:fall 4s linear forwards;
+    z-index:999;
+}
+
+@keyframes fall{
+    to{transform:translateY(110vh) rotate(360deg);opacity:0;}
+}
+
+/* MOBILE */
+@media(max-width:600px){
+    h1{font-size:2rem;}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND SLIDES -->
+<img class="bg-slide active" src="mum1.jpg">
+<img class="bg-slide" src="mum2.jpg">
+<img class="bg-slide" src="mum3.jpg">
+<img class="bg-slide" src="mum4.jpg">
+<img class="bg-slide" src="mum5.jpg">
+<img class="bg-slide" src="mum6.jpg">
+<img class="bg-slide" src="mum7.jpg">
+<img class="bg-slide" src="mum8.jpg">
+<img class="bg-slide" src="mum9.jpg">
+<img class="bg-slide" src="mum10.jpg">
+<img class="bg-slide" src="mum11.jpg">
+<img class="bg-slide" src="mum12.jpg">
+<img class="bg-slide" src="mum13.jpg">
+<img class="bg-slide" src="mum14.jpg">
+<img class="bg-slide" src="mum15.jpg">
+<img class="bg-slide" src="mum16.jpg">
+<img class="bg-slide" src="mum17.jpg">
+<img class="bg-slide" src="mum18.jpg">
+<img class="bg-slide" src="mum19.jpg">
+<img class="bg-slide" src="mum20.jpg">
+<img class="bg-slide" src="mum21.jpg">
+<img class="bg-slide" src="mum22.jpg">
+<img class="bg-slide" src="mum23.jpg">
+<img class="bg-slide" src="mum24.jpg">
+<img class="bg-slide" src="mum25.jpg">
+<img class="bg-slide" src="mum26.jpg">
+<img class="bg-slide" src="mum27.jpg">
+<img class="bg-slide" src="mum28.jpg">
+
+<div class="overlay"></div>
+
+<!-- MUSIC -->
+<audio id="music" loop>
+    <source src="birthday-song.mp3" type="audio/mpeg">
+</audio>
+
+<!-- CONTENT -->
+<div class="container">
+
+    <h1>Happy Birthday Mum ❤️</h1>
+
+    <div id="typing"></div>
+
+    <button onclick="start()">Celebrate Mum 🎉</button>
+
+</div>
+
+<script>
+
+const music = document.getElementById("music");
+
+/* BACKGROUND SLIDESHOW */
+const slides = document.querySelectorAll(".bg-slide");
+let i = 0;
+
+function changeBg(){
+    slides[i].classList.remove("active");
+    i = (i + 1) % slides.length;
+    slides[i].classList.add("active");
+}
+
+setInterval(changeBg, 5000);
+
+/* TYPING LETTER */
+const text = `Dear Mum,
+
+Today, We celebrate you not just because it is your birthday, but because you are the most important woman in our lives.
+
+I may not always find the perfect words to express how much I love you, but I hope you always feel it in my actions, in my gratitude, and in the way I carry you in my heart every day.
+
+You have been my strength in moments when I felt weak, my comfort when life felt overwhelming, and my constant reminder that love can be patient, selfless, and enduring.
+
+Thank you for every sacrifice you made quietly, every prayer you said when I didn’t even know I needed it, and every time you chose me over yourself without hesitation.
+
+I see now how much you carry without complaint, how much you give without asking for anything in return, and how deeply you love even when it goes unnoticed. You are truly extraordinary.
+
+If I could give you even a fraction of the happiness, peace, and joy you have given me, I would spend my entire life doing it.
+
+On this special day, I pray that life rewards you with rest for your body, peace for your heart, joy that overflows, and love that surrounds you endlessly.
+
+May you grow older in good health, in laughter, in grace, and in the warmth of knowing how deeply you are loved.
+
+I am who I am because of you, and I will always carry you with me in everything I become.
+
+Happy Birthday, Mum.
+
+I love you forever ❤️`;
+let x = 0;
+
+function type(){
+    if(x < text.length){
+        document.getElementById("typing").innerHTML += text[x];
+        x++;
+        setTimeout(type, 50);
+    }
+}
+
+setTimeout(type, 4000);
+
+/* START */
+function start(){
+
+    music.play().catch(()=>{});
+
+    for(let i=0;i<30;i++){
+        firework();
+    }
+
+    for(let i=0;i<80;i++){
+        setTimeout(confetti, i*30);
+    }
+}
+
+/* HEARTS */
+setInterval(()=>{
+    const h=document.createElement("div");
+    h.classList.add("heart");
+    h.innerHTML="❤";
+    h.style.left=Math.random()*100+"vw";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),6000);
+},250);
+
+/* FIREWORKS */
+function firework(){
+    const f=document.createElement("div");
+    f.classList.add("firework");
+    f.style.left=Math.random()*window.innerWidth+"px";
+    f.style.top=Math.random()*window.innerHeight+"px";
+    document.body.appendChild(f);
+    setTimeout(()=>f.remove(),1000);
+}
+
+/* CONFETTI */
+function confetti(){
+    const c=document.createElement("div");
+    c.classList.add("confetti");
+    c.style.left=Math.random()*window.innerWidth+"px";
+    c.style.background=["gold","pink","white","#f7d774"][Math.floor(Math.random()*4)];
+    document.body.appendChild(c);
+    setTimeout(()=>c.remove(),4000);
+}
+
+</script>
+
+</body>
+</html>
